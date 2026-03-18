@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cette page commence en version mobile à une seule colonne, puis passe en disposition desktop avec media queries." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <title>Démo Mobile First</title>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <div class="container">
+
+    <header class="header">
+      <h1 class="header__title">Page Mobile First</h1>
+      <p class="header__subtitle">
+        Cette page commence en version mobile à une seule colonne, puis passe
+        en disposition desktop avec media queries.
+      </p>
+    </header>
+
+    <main id="main-content" class="layout">
+
+      <section class="card" aria-labelledby="content-title">
+        <h2 id="content-title" class="card__title">Contenu principal</h2>
+        <p class="card__text">
+          En version mobile, cette section occupe toute la largeur. C'est le
+          comportement par défaut. À partir de 768px, la mise en page passe en
+          deux colonnes grâce à une media query.
+        </p>
+        <button type="button" class="button">
+          Action principale
+          <svg class="button__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </section>
+
+      <aside class="card sidebar" aria-labelledby="sidebar-title">
+        <h2 id="sidebar-title" class="card__title">Barre latérale</h2>
+        <p class="card__text">
+          Sur mobile, cette zone apparaît sous le contenu principal. Sur
+          desktop, elle se place à droite.
+        </p>
+      </aside>
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p>Démo Mobile First</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
